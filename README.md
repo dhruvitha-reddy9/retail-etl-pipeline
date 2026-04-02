@@ -95,7 +95,7 @@ The processed data is visualized using **Looker Studio**, enabling interactive d
 * Automating infrastructure using shell scripts
 
 
-## 🔮 Future Improvements
+# Future Improvements
 
 * Add data validation and error handling
 * Implement workflow orchestration using Airflow
